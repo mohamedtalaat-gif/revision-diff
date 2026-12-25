@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "revision-diff"
+version = "1.0.0"
+description = "Compares two tags of a git repository: the files that were added, removed or renamed, the Python definitions with their complexity, the imports, the calls and the cycles, read from the object store without a checkout and without running anything from the repository."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Talaat" }]
+keywords = ["git", "diff", "tags", "static-analysis", "ast", "provenance", "reproducibility", "code-review"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Software Development :: Version Control :: Git",
+]
+dependencies = [
+  "code-facts @ git+https://github.com/mohamedtalaat-gif/code-facts@1.0.1",
+]
+
+[project.scripts]
+revision-diff = "revision_diff.cli:main"
+
+[tool.setuptools]
+packages = ["revision_diff"]

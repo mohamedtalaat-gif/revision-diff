@@ -1,0 +1,42 @@
+name: test
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: git version and an identity for the commits that the tests make
+        run: |
+          git --version
+          git config --global user.name "Test Runner"
+          git config --global user.email "test-runner.invalid"
+      - name: install code-facts at the version that the definitions were written against
+        run: python -m pip install "code-facts @ git+https://github.com/mohamedtalaat-gif/code-facts@1.0.1"
+      - name: tests, with the count of declared against run
+        run: python scripts/check_test_count.py tests --min 465
+      - name: build the wheel and use it in a clean environment
+        run: |
+          python -m pip install build
+          python -m build --wheel --outdir dist
+          python -m venv "$RUNNER_TEMP/clean"
+          "$RUNNER_TEMP/clean/bin/pip" install dist/*.whl
+          python -c "import os, sys; sys.path.insert(0, os.getcwd()); from tests import support; r = support.two_tags(support.V1, support.V2); open(os.path.join(os.environ['RUNNER_TEMP'], 'repository'), 'w').write(r.dir)"
+          cd "$RUNNER_TEMP"
+          "$RUNNER_TEMP/clean/bin/revision-diff" --version
+          status=0
+          "$RUNNER_TEMP/clean/bin/revision-diff" "$(cat repository)" v1 v2 --json > result.json || status=$?
+          test "$status" = 0
+          python -c "import json; r = json.load(open('result.json')); s = r['summary']; assert r['verdict'] == 'complete' and (s['files']['added'], s['files']['renamed'], s['files']['changed']) == (1, 1, 3), s"
+          status=0
+          "$RUNNER_TEMP/clean/bin/revision-diff" "$(cat repository)" v1 nothing > /dev/null 2>&1 || status=$?
+          test "$status" = 2

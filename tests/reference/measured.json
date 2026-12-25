@@ -1,0 +1,294 @@
+{
+ "budget": {
+  "large_files.bytes": {
+   "3.10": 7827,
+   "3.12": 7827,
+   "3.13": 7827
+  },
+  "large_files.files": {
+   "3.10": 30,
+   "3.12": 30,
+   "3.13": 30
+  },
+  "large_files.git_processes": {
+   "3.10": 17,
+   "3.12": 17,
+   "3.13": 17
+  },
+  "large_files.rss": {
+   "3.10": 142262272,
+   "3.12": 152453120,
+   "3.13": 153124864
+  },
+  "large_files.seconds": {
+   "3.10": 1.5032,
+   "3.12": 1.5681,
+   "3.13": 1.7042
+  },
+  "largest_file.bytes": {
+   "3.10": 5486,
+   "3.12": 5486,
+   "3.13": 5486
+  },
+  "largest_file.files": {
+   "3.10": 2,
+   "3.12": 2,
+   "3.13": 2
+  },
+  "largest_file.git_processes": {
+   "3.10": 17,
+   "3.12": 17,
+   "3.13": 17
+  },
+  "largest_file.rss": {
+   "3.10": 73367552,
+   "3.12": 69337088,
+   "3.13": 76169216
+  },
+  "largest_file.seconds": {
+   "3.10": 0.4262,
+   "3.12": 0.4377,
+   "3.13": 0.4663
+  },
+  "many_files.bytes": {
+   "3.10": 64248,
+   "3.12": 64248,
+   "3.13": 64248
+  },
+  "many_files.files": {
+   "3.10": 600,
+   "3.12": 600,
+   "3.13": 600
+  },
+  "many_files.git_processes": {
+   "3.10": 17,
+   "3.12": 17,
+   "3.13": 17
+  },
+  "many_files.rss": {
+   "3.10": 23330816,
+   "3.12": 24363008,
+   "3.13": 26050560
+  },
+  "many_files.seconds": {
+   "3.10": 0.7274,
+   "3.12": 0.7274,
+   "3.13": 0.7116
+  },
+  "small.bytes": {
+   "3.10": 8336,
+   "3.12": 8336,
+   "3.13": 8336
+  },
+  "small.files": {
+   "3.10": 8,
+   "3.12": 8,
+   "3.13": 8
+  },
+  "small.git_processes": {
+   "3.10": 17,
+   "3.12": 17,
+   "3.13": 17
+  },
+  "small.rss": {
+   "3.10": 22560768,
+   "3.12": 24166400,
+   "3.13": 21921792
+  },
+  "small.seconds": {
+   "3.10": 0.2203,
+   "3.12": 0.2181,
+   "3.13": 0.2226
+  },
+  "stdlib_slice.bytes": {
+   "3.10": 166212,
+   "3.12": 204983,
+   "3.13": 311500
+  },
+  "stdlib_slice.files": {
+   "3.10": 109,
+   "3.12": 117,
+   "3.13": 117
+  },
+  "stdlib_slice.git_processes": {
+   "3.10": 17,
+   "3.12": 17,
+   "3.13": 17
+  },
+  "stdlib_slice.rss": {
+   "3.10": 73400320,
+   "3.12": 80166912,
+   "3.13": 75825152
+  },
+  "stdlib_slice.seconds": {
+   "3.10": 1.2557,
+   "3.12": 1.1802,
+   "3.13": 1.2227
+  }
+ },
+ "cross_check": {
+  "first_private_tree": {
+   "agree": true,
+   "python": "3.13",
+   "rows": [
+    [
+     "files",
+     "56 at the first tag, 58 at the second"
+    ],
+    [
+     "files added, removed, changed, renamed",
+     "2, 0, 44, 0"
+    ],
+    [
+     "files not parsed at the first tag, at the second",
+     "0, 0"
+    ],
+    [
+     "paths not compared",
+     "0"
+    ],
+    [
+     "definitions at the first tag (functions, classes)",
+     "378, 65"
+    ],
+    [
+     "definitions added, removed, moved, text changed, unchanged",
+     "63, 0, 0, 28, 415"
+    ],
+    [
+     "classes defined more than once, left out of the text",
+     "0"
+    ],
+    [
+     "external names added, removed (sure)",
+     "2, 0"
+    ],
+    [
+     "external names that depend on a call that imports by a string",
+     "0 added, 0 removed"
+    ],
+    [
+     "verdict of the tool",
+     "complete"
+    ],
+    [
+     "files in groups of the same bytes that are not paired",
+     "0"
+    ],
+    [
+     "pairs that git finds and the tool leaves unpaired",
+     "0"
+    ]
+   ]
+  },
+  "python_org_3_11_and_3_14": {
+   "agree": true,
+   "python": "3.14",
+   "rows": [
+    [
+     "files",
+     "1824 at the first tag, 1851 at the second"
+    ],
+    [
+     "files added, removed, changed, renamed",
+     "428, 401, 888, 8"
+    ],
+    [
+     "files not parsed at the first tag, at the second",
+     "12, 4"
+    ],
+    [
+     "paths not compared",
+     "4"
+    ],
+    [
+     "definitions at the first tag (functions, classes)",
+     "59289, 12945"
+    ],
+    [
+     "definitions added, removed, moved, text changed, unchanged",
+     "18260, 8614, 4576, 8005, 50903"
+    ],
+    [
+     "classes defined more than once, left out of the text",
+     "136"
+    ],
+    [
+     "external names added, removed (sure)",
+     "34, 18"
+    ],
+    [
+     "external names that depend on a call that imports by a string",
+     "13 added, 6 removed"
+    ],
+    [
+     "verdict of the tool",
+     "incomplete"
+    ],
+    [
+     "files in groups of the same bytes that are not paired",
+     "27"
+    ],
+    [
+     "pairs that git finds and the tool leaves unpaired",
+     "8"
+    ]
+   ]
+  },
+  "second_private_tree": {
+   "agree": true,
+   "python": "3.13",
+   "rows": [
+    [
+     "files",
+     "7 at the first tag, 190 at the second"
+    ],
+    [
+     "files added, removed, changed, renamed",
+     "183, 0, 7, 0"
+    ],
+    [
+     "files not parsed at the first tag, at the second",
+     "0, 0"
+    ],
+    [
+     "paths not compared",
+     "0"
+    ],
+    [
+     "definitions at the first tag (functions, classes)",
+     "13, 0"
+    ],
+    [
+     "definitions added, removed, moved, text changed, unchanged",
+     "1488, 2, 0, 8, 3"
+    ],
+    [
+     "classes defined more than once, left out of the text",
+     "0"
+    ],
+    [
+     "external names added, removed (sure)",
+     "77, 0"
+    ],
+    [
+     "external names that depend on a call that imports by a string",
+     "0 added, 0 removed"
+    ],
+    [
+     "verdict of the tool",
+     "complete"
+    ],
+    [
+     "files in groups of the same bytes that are not paired",
+     "0"
+    ],
+    [
+     "pairs that git finds and the tool leaves unpaired",
+     "0"
+    ]
+   ]
+  }
+ },
+ "machine": "arm64, Darwin"
+}
